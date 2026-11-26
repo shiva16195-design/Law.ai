@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legal Agents · India</title>
+<style>
+:root{
+  --bg:#f5f4ef; --panel:#ffffff; --panel2:#faf9f6; --ink:#1a2333; --muted:#677086; --line:#e3e0d6;
+  --brand:#1f3a5f; --brand-ink:#ffffff; --accent:#a8842f; --accent-bg:#f7efd9;
+  --ok:#1b7a4b; --ok-bg:#e3f4ea; --warn:#9a5b00; --warn-bg:#fdf1d9; --bad:#b42318; --bad-bg:#fde8e6;
+  --info:#1f5fa8; --info-bg:#e6effa; --shadow:0 1px 2px rgba(20,30,50,.06),0 4px 14px rgba(20,30,50,.05);
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e131a; --panel:#161d27; --panel2:#1a222d; --ink:#e7ebf2; --muted:#93a0b5; --line:#283140;
+    --brand:#7fa8dc; --brand-ink:#0e131a; --accent:#d6b45f; --accent-bg:#2b2616;
+    --ok:#5fcf93; --ok-bg:#12281d; --warn:#f0b455; --warn-bg:#2d2412; --bad:#ff8a7e; --bad-bg:#32181a;
+    --info:#7fb2f0; --info-bg:#14253a; --shadow:none;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e131a; --panel:#161d27; --panel2:#1a222d; --ink:#e7ebf2; --muted:#93a0b5; --line:#283140;
+  --brand:#7fa8dc; --brand-ink:#0e131a; --accent:#d6b45f; --accent-bg:#2b2616;
+  --ok:#5fcf93; --ok-bg:#12281d; --warn:#f0b455; --warn-bg:#2d2412; --bad:#ff8a7e; --bad-bg:#32181a;
+  --info:#7fb2f0; --info-bg:#14253a; --shadow:none;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);margin:0;letter-spacing:.1px}
+a{color:var(--info)}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:99;transition:width .4s}
+body.busy #bar{width:85%;transition:width 8s cubic-bezier(.1,.7,.2,1)}
+
+.app{display:grid;grid-template-columns:320px 1fr;min-height:100%}
+.side{background:var(--panel);border-right:1px solid var(--line);padding:20px 18px;display:flex;flex-direction:column;gap:20px;
+  position:sticky;top:0;height:100vh;overflow:auto}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:42px;height:42px;border-radius:11px;background:var(--brand);color:var(--brand-ink);display:grid;place-items:center;font-size:22px}
+.brand h1{font-size:19px;line-height:1.15}
+.brand small{color:var(--muted);font-size:12px}
+.sec-title{font-size:11px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+
+.drop{border:1.5px dashed var(--line);border-radius:12px;padding:16px;text-align:center;background:var(--panel2);cursor:pointer;transition:.15s}
+.drop:hover,.drop.over{border-color:var(--accent);background:var(--accent-bg)}
+.drop b{display:block;font-size:14px}
+.drop span{font-size:12px;color:var(--muted)}
+.doclist{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.doclist li{display:flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel2);font-size:13px}
+.doclist li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.linkbtn{background:none;border:0;padding:0;color:var(--info);cursor:pointer;font-size:13px;text-decoration:underline}
+
+label.f{display:block;font-size:12px;color:var(--muted);margin:10px 0 4px}
+.in{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:var(--panel);outline:none}
+.in:focus{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent)}
+textarea.in{resize:vertical;min-height:44px}
+
+.btn{text-decoration:none;color:inherit;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:9px 15px;border-radius:9px;border:1px solid var(--line);
+  background:var(--panel);cursor:pointer;font-weight:600;font-size:14px;transition:.12s;white-space:nowrap}
+.btn:hover{border-color:var(--brand)}
+.btn.primary{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.block{width:100%}
+.btn.sm{padding:6px 11px;font-size:13px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+body.busy .btn{pointer-events:none;opacity:.7}
+
+.stepper{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.stepper li{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
+.stepper .dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:12px;flex:none}
+.stepper li.done{color:var(--ink)}
+.stepper li.done .dot{background:var(--ok);border-color:var(--ok);color:#fff}
+
+.badge{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:700;line-height:1.5}
+.b-ok{background:var(--ok-bg);color:var(--ok)} .b-warn{background:var(--warn-bg);color:var(--warn)}
+.b-bad{background:var(--bad-bg);color:var(--bad)} .b-info{background:var(--info-bg);color:var(--info)}
+.b-mute{background:var(--panel2);color:var(--muted);border:1px solid var(--line)}
+.release{padding:12px 14px;border-radius:11px;font-size:13px;font-weight:600;line-height:1.4}
+
+.main{min-width:0;max-width:100%;padding:0 32px 60px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 14px;flex-wrap:wrap}
+.top h2{font-size:26px}
+.top p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.top .acts{display:flex;gap:8px;flex-wrap:wrap}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:22px;overflow-x:auto}
+.tab{background:none;border:0;border-bottom:3px solid transparent;padding:11px 16px;cursor:pointer;color:var(--muted);font-weight:600;font-size:14px;white-space:nowrap}
+.tab:hover{color:var(--ink)}
+.tab.on{color:var(--brand);border-bottom-color:var(--accent)}
+.tab i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ok);margin-left:7px;vertical-align:middle}
+
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.stats{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.card{min-width:0;overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.card h3{font-size:17px;margin-bottom:12px;display:flex;align-items:center;gap:10px;justify-content:space-between}
+.card h3 small{font-family:var(--sans);font-size:12px;color:var(--muted);font-weight:500}
+.stat{padding:14px 16px}
+.stat b{display:block;font-family:var(--serif);font-size:28px;line-height:1.1}
+.stat span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
+.hero{border-radius:14px;padding:20px 24px;margin-bottom:16px;border:1px solid var(--line);display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.hero h3{font-size:20px}
+.hero p{margin:4px 0 0;font-size:14px;opacity:.9}
+.hero.ok{background:var(--ok-bg);color:var(--ok)} .hero.warn{background:var(--warn-bg);color:var(--warn)}
+.hero.bad{background:var(--bad-bg);color:var(--bad)} .hero.mute{background:var(--panel);color:var(--ink)}
+.hero.info{background:var(--info-bg);color:var(--info)}
+.hero .ink{color:var(--ink)}
+
+.kv{display:grid;grid-template-columns:130px 1fr;gap:8px 14px;font-size:14px;align-items:start}
+.kv dt{color:var(--muted)} .kv dd{margin:0;word-break:break-word}
+.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.list li{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);font-size:14px}
+.list li .snip{color:var(--muted);font-size:13px;margin-top:3px;display:block}
+.ref{display:inline-block;border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:1px 7px;margin-left:6px;font-size:11.5px;
+  color:var(--info);cursor:pointer;font-family:var(--mono);vertical-align:baseline}
+.ref{white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.ref:hover{border-color:var(--info)}
+.kv dd .ref{margin-left:0;margin-top:3px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:3px 10px;border-radius:99px;background:var(--info-bg);color:var(--info);font-size:13px;font-weight:600}
+.empty{padding:46px 20px;text-align:center;color:var(--muted)}
+.empty h3{color:var(--ink);margin-bottom:6px}
+.nf{color:var(--muted);font-style:italic}
+.missing{background:var(--warn-bg);color:var(--warn);padding:0 5px;border-radius:4px;font-weight:700;font-style:normal}
+
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+details{border:1px solid var(--line);border-radius:10px;background:var(--panel2);padding:9px 12px;margin-top:8px}
+summary{cursor:pointer;font-weight:600;font-size:14px}
+details p{margin:8px 0 0;font-size:13.5px;color:var(--muted)}
+
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.row .grow{flex:1;min-width:220px}
+
+.paper{background:#fff;color:#1d2433;border:1px solid var(--line);border-radius:6px;max-width:820px;margin:18px auto 0;
+  padding:52px 64px;font-family:var(--serif);font-size:15.5px;line-height:1.7;box-shadow:var(--shadow)}
+.paper h1{text-align:center;font-size:23px;text-transform:uppercase;letter-spacing:1.4px;margin-bottom:4px}
+.paper .stamp{text-align:center;font-family:var(--sans);font-size:11.5px;color:#8a5a00;letter-spacing:.5px;text-transform:uppercase;margin-bottom:26px}
+.paper h4{font-size:13px;letter-spacing:1.2px;text-transform:uppercase;border-bottom:1px solid #d9d4c5;padding-bottom:3px;margin:26px 0 10px;color:#4a4333}
+.paper table th{color:#6b6454;font-family:var(--sans);letter-spacing:0;font-size:13px;width:200px}
+.paper td,.paper th{border-bottom:1px solid #eee9da}
+.paper ol,.paper ul{margin:6px 0;padding-left:22px}
+.paper .missing{background:#fdf1d9;color:#8a5a00}
+.paper .cite{font-size:14px;color:#2b3550}
+.paper .tiny{font-family:var(--sans);font-size:12px;color:#777}
+
+.banner{padding:11px 14px;border-radius:10px;background:var(--warn-bg);color:var(--warn);font-size:13.5px;font-weight:600;margin-bottom:6px}
+
+.chat{display:flex;flex-direction:column;gap:14px;max-width:860px;margin:0 auto}
+.msgs{display:flex;flex-direction:column;gap:14px;min-height:200px}
+.bubble{scroll-margin-bottom:96px;max-width:88%;padding:12px 15px;border-radius:14px;font-size:14.5px}
+.bubble.user{align-self:flex-end;background:var(--brand);color:var(--brand-ink);border-bottom-right-radius:4px}
+.bubble.bot{align-self:flex-start;background:var(--panel);border:1px solid var(--line);border-bottom-left-radius:4px;box-shadow:var(--shadow)}
+.bubble ul{margin:6px 0 0;padding-left:18px} .bubble li{margin:6px 0}
+.bubble .meta{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.sugg{display:flex;gap:8px;flex-wrap:wrap}
+.sugg button{border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:6px 13px;cursor:pointer;font-size:13px}
+.sugg button:hover{border-color:var(--brand);color:var(--brand)}
+.composer{display:flex;gap:10px;position:sticky;bottom:14px;background:var(--bg);padding-top:8px}
+.composer textarea{flex:1}
+.dots span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:var(--muted);animation:b 1s infinite}
+.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,80%,100%{opacity:.2}40%{opacity:1}}
+
+.page{margin-bottom:14px}
+.page pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:var(--mono);font-size:13px;line-height:1.6}
+.page.flash{animation:fl 1.6s}
+@keyframes fl{0%,60%{box-shadow:0 0 0 3px var(--accent)}100%{box-shadow:var(--shadow)}}
+
+#toasts{position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:8px;z-index:100}
+.toast{background:var(--ink);color:var(--bg);padding:11px 15px;border-radius:10px;font-size:14px;max-width:360px;box-shadow:0 6px 22px rgba(0,0,0,.25);animation:in .2s}
+.toast.bad{background:var(--bad);color:#fff} .toast.warn{background:var(--warn);color:#fff}
+@keyframes in{from{transform:translateY(8px);opacity:0}}
+
+@media (max-width:900px){
+  .app{grid-template-columns:minmax(0,1fr)} .side{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+  .main{padding:0 16px 50px} .paper{padding:30px 22px}
+}
+@media print{
+  body *{visibility:hidden} #paper,#paper *{visibility:visible}
+  #paper{position:absolute;left:0;top:0;width:100%;border:0;box-shadow:none;margin:0;padding:0}
+}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <div class="logo">⚖</div>
+      <div><h1>Legal Agents</h1><small>India · Review · Research · Draft · Verify</small></div>
+    </div>
+
+    <div>
+      <div class="sec-title">Case documents</div>
+      <div class="drop" id="drop">
+        <b>Drop files here or click</b>
+        <span>.txt · .md · .pdf</span>
+        <input id="file" type="file" multiple accept=".txt,.md,.pdf" hidden>
+      </div>
+      <ul class="doclist" id="docList"></ul>
+      <div style="margin-top:10px;display:flex;gap:14px;flex-wrap:wrap">
+        <button class="linkbtn" id="sampleBtn">Load sample FIR</button>
+        <button class="linkbtn" id="resetBtn">Reset session</button>
+      </div>
+    </div>
+
+    <div>
+      <div class="sec-title">Pipeline settings</div>
+      <label class="f" for="cfgType">Document to draft</label>
+      <select class="in" id="cfgType"></select>
+      <label class="f" for="cfgBy">Verified by (advocate, optional)</label>
+      <input class="in" id="cfgBy" placeholder="Adv. Name">
+      <label class="f" for="cfgOn">Verified on (optional)</label>
+      <input class="in" id="cfgOn" type="date">
+      <button class="btn primary block" id="fullBtn" style="margin-top:14px">▶ Run full pipeline</button>
+    </div>
+
+    <div>
+      <div class="sec-title">Progress</div>
+      <ul class="stepper" id="stepper"></ul>
+    </div>
+    <div id="release"></div>
+  </aside>
+
+  <main class="main">
+    <header class="top">
+      <div><h2 id="pageTitle">Overview</h2><p id="pageSub"></p></div>
+      <div class="acts">
+        <a class="btn sm" href="/api/export" download="pipeline.json">⬇ Export JSON</a>
+        <button class="btn sm" id="themeBtn">◐ Theme</button>
+      </div>
+    </header>
+    <nav class="tabs" id="tabs" role="tablist"></nav>
+    <section id="view"></section>
+  </main>
+</div>
+<div id="toasts"></div>
+
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fm = s => esc(s).replaceAll("[MISSING INFORMATION]", '<span class="missing">[MISSING INFORMATION]</span>');
+const pretty = k => k.split("_").map(w => w === "fir" ? "FIR" : w[0].toUpperCase() + w.slice(1)).join(" ");
+const NF = '<span class="nf">Not found in the provided documents.</span>';
+const HDR = {"X-Requested-With": "legal-ui"};
+
+const TABS = [
+  ["overview", "Overview", "Pipeline status, key numbers and audit trail"],
+  ["review", "Case Review", "Facts, parties, dates, evidence and issues - each cited to its page"],
+  ["research", "Research", "Statutes and judgments from the trusted corpus only"],
+  ["draft", "Draft", "A draft for advocate review - never for direct filing"],
+  ["verify", "Verification", "Every claim re-checked against the original pages and trusted corpus"],
+  ["chat", "Assistant", "Ask questions; every answer is traced to a source and re-verified"],
+  ["docs", "Documents", "The uploaded pages exactly as the agents read them"],
+];
+const S = {snap: null, exp: {}, pages: [], tab: "overview", chat: [], q: "bail in murder case", msg: "", uploaded: [], busy: 0};
+
+/* ---------- plumbing ---------- */
+function toast(msg, kind = "") {
+  const t = document.createElement("div");
+  t.className = "toast " + kind; t.textContent = msg;
+  $("#toasts").appendChild(t); setTimeout(() => t.remove(), 5200);
+}
+function setBusy(d) { S.busy += d; document.body.classList.toggle("busy", S.busy > 0); }
+async function api(path, body) {
+  setBusy(1);
+  try {
+    const opt = body === undefined ? {headers: HDR}
+      : {method: "POST", headers: {...HDR, "Content-Type": "application/json"}, body: JSON.stringify(body)};
+    const r = await fetch(path, opt);
+    const j = await r.json().catch(() => ({error: "Bad response from server"}));
+    if (!r.ok) throw new Error(j.error || r.statusText);
+    return j;
+  } catch (e) { toast(e.message, "bad"); throw e; }
+  finally { setBusy(-1); }
+}
+function apply(j) { if (j.state) S.snap = j.state; if (j.export) S.exp = j.export; }
+async function act(path, body, tab) {
+  const j = await api(path, body);
+  apply(j);
+  if (j.result && j.result.error) toast(j.result.error, "warn");
+  if (tab) S.tab = tab;
+  render();
+  return j;
+}
+const needDocs = () => { if (!S.snap || !S.snap.docs.length) { toast("Upload a document (or load the sample FIR) first.", "warn"); return true; } return false; };
+const cfg = () => ({type: $("#cfgType").value, verified_by: $("#cfgBy").value, verified_on: $("#cfgOn").value});
+
+/* ---------- documents ---------- */
+const toB64 = f => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(",")[1]); r.onerror = rej; r.readAsDataURL(f); });
+async function refreshPages() { S.pages = S.snap && S.snap.docs.length ? (await api("/api/documents")).pages : []; }
+async function loadDocs(body) {
+  const j = await api("/api/load", body); apply(j); S.chat = [];
+  (j.result.warnings || []).forEach(w => toast(w, "warn"));
+  await refreshPages(); S.tab = "overview"; render();
+  toast(`Loaded ${j.result.pages} page(s). Now run the pipeline or open a tab.`);
+}
+async function uploadFiles(files) {
+  const names = [];
+  for (const f of files) {
+    if (!/\.(txt|md|pdf)$/i.test(f.name)) { toast(`${f.name}: unsupported type`, "warn"); continue; }
+    try { names.push((await api("/api/upload", {name: f.name, data: await toB64(f)})).name); } catch (e) {}
+  }
+  if (!names.length) return;
+  S.uploaded = [...new Set([...S.uploaded, ...names])];
+  await loadDocs({files: S.uploaded});
+}
+function openDoc(doc, page) {
+  S.tab = "docs"; render();
+  const el = document.querySelector(`.page[data-doc="${CSS.escape(doc)}"][data-page="${page}"]`);
+  if (el) { el.scrollIntoView({behavior: "smooth", block: "center"}); el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1700); }
+}
+const ref = (d, p) => d ? `<button class="ref" data-doc="${esc(d)}" data-page="${esc(p)}" title="Open source page">${esc(d)} · p.${esc(p)}</button>` : "";
+
+/* ---------- sidebar ---------- */
+function relClass(s) {
+  if (/^READY/.test(s)) return /pending/.test(s) ? "warn" : "ok";
+  if (/^BLOCKED/.test(s)) return "bad";
+  return "mute";
+}
+function renderSide() {
+  const sn = S.snap; if (!sn) return;
+  $("#docList").innerHTML = sn.docs.length
+    ? sn.docs.map(d => `<li>📄 <span title="${esc(d)}">${esc(d)}</span></li>`).join("") + `<li style="border:0;background:none;padding:2px 4px;color:var(--muted)">${sn.pages} page(s) loaded</li>`
+    : `<li style="color:var(--muted)">No documents loaded</li>`;
+  const sel = $("#cfgType");
+  if (!sel.options.length) sel.innerHTML = sn.draft_types.map(t => `<option value="${esc(t.key)}">${esc(t.label)}</option>`).join("");
+  if (!sel.dataset.set) { sel.value = "bail"; sel.dataset.set = 1; }
+  const steps = [["review", "Case review"], ["research", "Legal research"], ["draft", "Drafting"], ["verification", "Verification"]];
+  $("#stepper").innerHTML = steps.map(([k, l]) => `<li class="${sn.done[k] ? "done" : ""}"><span class="dot">${sn.done[k] ? "✓" : ""}</span>${l}</li>`).join("");
+  const c = relClass(sn.release_status);
+  $("#release").innerHTML = `<div class="sec-title">Release status</div><div class="release hero ${c}" style="margin:0;display:block">${esc(sn.release_status)}</div>`;
+}
+function renderTabs() {
+  $("#tabs").innerHTML = TABS.map(([k, l]) => {
+    const dn = S.snap && ({review: "review", research: "research", draft: "draft", verify: "verification"})[k];
+    return `<button class="tab ${S.tab === k ? "on" : ""}" role="tab" data-tab="${k}">${l}${dn && S.snap.done[dn] ? "<i></i>" : ""}</button>`;
+  }).join("");
+  const t = TABS.find(x => x[0] === S.tab); $("#pageTitle").textContent = t[1]; $("#pageSub").textContent = t[2];
+}
+
+/* ---------- views ---------- */
+function empty(title, text, btn) {
+  return `<div class="card empty"><h3>${esc(title)}</h3><p>${esc(text)}</p>${btn || ""}</div>`;
+}
+function vOverview() {
+  const e = S.exp, sn = S.snap, r = e.review, rs = e.research, v = e.verification;
+  const nAuth = rs && !rs.error ? rs.relevant_laws.length + rs.relevant_judgments.length : "–";
+  const stats = [["Pages", sn.pages], ["Key facts", r ? r.key_facts.length : "–"], ["Evidence items", r ? r.evidence.length : "–"],
+    ["Legal issues", r ? r.legal_issues.length : "–"], ["Authorities", nAuth],
+    ["Claims verified", v ? v.verified_claims.length : "–"], ["Unsupported", v ? v.unsupported_claims.length : "–"]];
+  let next, kind = "info";
+  if (!sn.docs.length) next = ["Start by adding your case documents", "Drop an FIR, order or petition on the left - or load the sample FIR to try the system."];
+  else if (!sn.done.review) next = ["Documents loaded - ready to run", "Click “Run full pipeline” on the left, or open Case Review to run one stage at a time."];
+  else if (!sn.done.draft) next = ["Case reviewed - generate your draft", "Open the Draft tab and choose the document type."];
+  else if (!sn.done.verification) next = ["Draft ready - verify it", "Open Verification to re-check every claim before anyone relies on it."];
+  else { kind = relClass(sn.release_status); next = [sn.release_status, "Output is a draft for a qualified advocate - never file it unreviewed."]; }
+  const log = (e.audit_log || []).slice().reverse();
+  return `<div class="hero ${kind}"><div><h3>${esc(next[0])}</h3><p class="${kind === "mute" ? "" : ""}">${esc(next[1])}</p></div></div>
+  <div class="grid stats" style="margin-bottom:16px">${stats.map(([l, n]) => `<div class="card stat"><b>${n}</b><span>${l}</span></div>`).join("")}</div>
+  <div class="card"><h3>Audit log <small>every step is recorded</small></h3>
+  ${log.length ? `<table><tr><th>Time</th><th>Agent</th><th>Step</th><th>Status</th><th>Detail</th></tr>${log.map(x =>
+    `<tr><td>${esc(x.time.slice(11))}</td><td>${esc(x.agent)}</td><td>${esc(x.step)}</td><td><span class="badge ${/ok|approved/.test(x.status) ? "b-ok" : /error|not_approved/.test(x.status) ? "b-bad" : "b-mute"}">${esc(x.status)}</span></td><td>${esc(x.detail)}</td></tr>`).join("")}</table>`
+    : `<p class="nf">Nothing has run yet.</p>`}</div>`;
+}
+function vReview() {
+  const r = S.exp.review;
+  if (!r) return empty("No case review yet", "Reads your documents and extracts facts, parties, dates, evidence and issues - each with its page reference.",
+    `<button class="btn primary" data-act="review">Run case review</button>`);
+  const idRow = (label, key) => { const a = r.identifiers[key] || []; return `<dt>${label}</dt><dd>${a.length ? a.map(i => esc(i.value) + ref(i.document, i.page)).join("<br>") : NF}</dd>`; };
+  const party = role => { const a = r.parties[role] || []; return `<dt>${role[0].toUpperCase() + role.slice(1)}</dt><dd>${a.length ? a.map(i => esc(i.value) + ref(i.document, i.page)).join("<br>") : NF}</dd>`; };
+  const li = (arr, f) => arr.length ? `<ul class="list">${arr.map(f).join("")}</ul>` : `<p>${NF}</p>`;
+  return `<div style="display:flex;justify-content:flex-end;margin-bottom:14px"><button class="btn sm" data-act="review">↻ Re-run review</button></div>
+  ${(r.warnings || []).map(w => `<div class="banner">${esc(w)}</div>`).join("")}
+  <div class="grid g2">
+    <div class="card"><h3>Case identifiers</h3><dl class="kv">${idRow("FIR", "fir")}${idRow("Case no.", "case_number")}${idRow("Court", "court")}${idRow("Sections", "sections")}</dl></div>
+    <div class="card"><h3>Parties</h3><dl class="kv">${party("complainant")}${party("accused")}${party("witness")}</dl></div>
+    <div class="card"><h3>Important dates</h3>${r.important_dates.length ? `<div class="chips">${r.important_dates.map(d => `<span class="chip">${esc(d.value)}</span>`).join("")}</div>
+      <ul class="list" style="margin-top:12px">${r.important_dates.map(d => `<li>${esc(d.value)}${ref(d.document, d.page)}<span class="snip">…${esc(d.context)}…</span></li>`).join("")}</ul>` : `<p>${NF}</p>`}</div>
+    <div class="card"><h3>Legal issues spotted</h3>${li(r.legal_issues, i => `<li><span class="badge b-info">${esc(i.issue)}</span> matched “${esc(i.matched_term)}”${ref(i.document, i.page)}<span class="snip">${esc(i.snippet)}</span></li>`)}</div>
+  </div>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h3>Key facts <small>${r.key_facts.length}</small></h3>${li(r.key_facts, f => `<li>${esc(f.fact)}${ref(f.document, f.page)}</li>`)}</div>
+    <div class="card"><h3>Evidence <small>${r.evidence.length}</small></h3>${li(r.evidence, e => `<li><span class="badge b-mute">${esc(e.keyword)}</span>${ref(e.document, e.page)}<span class="snip">${esc(e.snippet)}</span></li>`)}</div>
+  </div>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h3>Contradictions</h3>${li(r.contradictions, c => `<li><b>${esc(c.signal_pair)}</b><span class="snip">A: ${esc(c.statement_a)} (${esc(c.source_a)})</span><span class="snip">B: ${esc(c.statement_b)} (${esc(c.source_b)})</span></li>`)}</div>
+    <div class="card"><h3>Missing information</h3>${r.missing_information.length ? `<ul class="list">${r.missing_information.map(m => `<li><span class="missing">${esc(m)}</span> - not found in the documents</li>`).join("")}</ul>` : `<p>None detected in the provided documents.</p>`}</div>
+  </div>`;
+}
+function vResearch() {
+  const rs = S.exp.research;
+  const form = `<div class="card" style="margin-bottom:16px"><div class="row"><div class="grow"><label class="f" for="q" style="margin-top:0">Research query</label>
+    <input class="in" id="q" value="${esc(S.q)}" placeholder="e.g. bail in murder case, rarest of rare, confession under section 164"></div>
+    <button class="btn primary" data-act="research">Search corpus</button><button class="btn" data-act="research-case" title="Use the issues and sections found by the review">From case review</button></div></div>`;
+  if (!rs) return form + empty("No research yet", "Searches only the closed, verified corpus (IPC / CrPC provisions and Supreme Court judgments). Nothing is invented.");
+  if (rs.error) return form + `<div class="banner">${esc(rs.error)}</div>`;
+  const laws = rs.relevant_laws.map(l => `<details><summary>Section ${esc(l.section)} · ${esc(l.title)}</summary><p>${esc(l.text)}</p>
+    <p><a href="${esc(l.source_url)}" target="_blank" rel="noopener noreferrer">Official source ↗</a></p></details>`).join("");
+  const js = rs.relevant_judgments.map(j => `<details><summary>${esc(j.title)} <span class="badge b-info">${esc(j.citation)}</span></summary><p>${esc(j.court)}, ${esc(j.year)}</p><p>${esc(j.holding)}</p>
+    <p><a href="${esc(j.source_url)}" target="_blank" rel="noopener noreferrer">Official source ↗</a></p></details>`).join("");
+  return form + `<div class="card" style="margin-bottom:16px"><h3>Issues identified</h3><div class="chips">${rs.legal_issue.map(i => `<span class="chip">${esc(i)}</span>`).join("")}</div>
+    <p class="tiny" style="color:var(--muted);font-size:12px;margin:10px 0 0">Query used: ${esc(rs.query_used)}</p></div>
+  <div class="grid g2"><div class="card"><h3>Statutes <small>${rs.relevant_laws.length}</small></h3>${laws || `<p class="nf">Not verified - nothing retrieved.</p>`}</div>
+  <div class="card"><h3>Judgments <small>${rs.relevant_judgments.length}</small></h3>${js || `<p class="nf">Not verified - nothing retrieved.</p>`}</div></div>
+  <div class="card" style="margin-top:16px"><h3>Connection to the case</h3><div style="white-space:pre-wrap;font-size:14px">${esc(rs.connection_to_case)}</div></div>
+  <div class="card" style="margin-top:16px"><h3>Source verification <small>${rs.verified_sources.length} verified · ${rs.unverified.length} not verified</small></h3>
+  ${rs.unverified.length ? `<ul class="list">${rs.unverified.map(u => `<li>Not verified: ${esc(String(u).slice(0, 140))}…</li>`).join("")}</ul>` : `<p>Every retrieved authority matched a verified, trusted source.</p>`}</div>`;
+}
+function paperText(d) {
+  const L = [d.document_title.toUpperCase(), d.status, "", "CASE DETAILS"];
+  Object.entries(d.case_details).forEach(([k, v]) => L.push(`  ${pretty(k)}: ${v}`));
+  L.push("", "FACTS", d.facts, "", "LEGAL GROUNDS", ...d.legal_grounds.map(g => "  - " + g), "", "APPLICABLE LAWS",
+    ...(d.applicable_laws.length ? d.applicable_laws.map(l => "  - " + l.citation) : ["  [MISSING INFORMATION]"]));
+  if (d.suggested_authorities.length) L.push("", "SUGGESTED AUTHORITIES (advocate to confirm)", ...d.suggested_authorities.map(s => "  - " + s.citation));
+  L.push("", "ARGUMENTS", ...d.arguments.map((a, i) => `  ${i + 1}. ${a}`), "", "PRAYER", ...d.prayer_relief.map((p, i) => `  ${i + 1}. ${p}`),
+    "", "VERIFICATION", d.verification, "", "SOURCES", ...d.sources_citations.map(s => "  - " + s.citation));
+  return L.join("\n");
+}
+function vDraft() {
+  const d = S.exp.draft, sn = S.snap;
+  const ctrl = `<div class="card" style="margin-bottom:16px"><div class="row"><div class="grow"><label class="f" style="margin-top:0">Document type</label>
+    <select class="in" id="draftType">${sn.draft_types.map(t => `<option value="${esc(t.key)}" ${t.key === (sn.doc_type || $("#cfgType").value) ? "selected" : ""}>${esc(t.label)}</option>`).join("")}</select></div>
+    <button class="btn primary" data-act="draft">${d && !d.error ? "↻ Regenerate" : "Generate draft"}</button></div>
+    <p style="margin:10px 0 0;font-size:13px;color:var(--muted)">Set “Verified by / on” in the sidebar to complete the verification block. Missing details are never guessed - they appear as <span class="missing">[MISSING INFORMATION]</span>.</p></div>`;
+  if (!d || d.error) return ctrl + (d && d.error ? `<div class="banner">${esc(d.error)}</div>` : empty("No draft yet", "The draft is built only from facts found in your documents and verified law from the trusted corpus."));
+  const rows = Object.entries(d.case_details).map(([k, v]) => `<tr><th>${esc(pretty(k))}</th><td>${fm(v)}</td></tr>`).join("");
+  const laws = d.applicable_laws.length ? `<ul class="cite">${d.applicable_laws.map(l => `<li>${esc(l.citation)} <span class="tiny">${l.cross_verified ? "✓ cross-verified" : ""}</span></li>`).join("")}</ul>` : `<p>${fm("[MISSING INFORMATION]")}</p>`;
+  return ctrl + `<div class="banner">⚠ ${esc(d.status)}. A qualified advocate must review it before use.</div>
+  <div style="display:flex;gap:8px;justify-content:flex-end;margin:10px 0 0"><button class="btn sm" id="copyDraft">Copy text</button>
+  <button class="btn sm" id="dlDraft">Download .txt</button><button class="btn sm" onclick="window.print()">Print</button></div>
+  <article class="paper" id="paper"><h1>${esc(d.document_title)}</h1><div class="stamp">${esc(d.status)}</div>
+  <h4>Case details</h4><table>${rows}</table>
+  <h4>Facts</h4><p>${fm(d.facts)}</p>
+  <h4>Legal grounds</h4><ul>${d.legal_grounds.map(g => `<li>${fm(g)}</li>`).join("")}</ul>
+  <h4>Applicable laws</h4>${laws}
+  ${d.suggested_authorities.length ? `<h4>Suggested authorities <span class="tiny">- advocate to confirm relevance</span></h4><ul class="cite">${d.suggested_authorities.map(s => `<li>${esc(s.citation)}</li>`).join("")}</ul>` : ""}
+  <h4>Arguments</h4><ol>${d.arguments.map(a => `<li>${fm(a)}</li>`).join("")}</ol>
+  <h4>Prayer</h4><ol>${d.prayer_relief.map(p => `<li>${fm(p)}</li>`).join("")}</ol>
+  <h4>Verification</h4><p>${fm(d.verification)}</p>
+  <h4>Sources &amp; citations</h4><ul class="cite">${d.sources_citations.map(s => `<li>${fm(s.citation)}</li>`).join("")}</ul>
+  ${Object.keys(d.provenance || {}).length ? `<h4>Fact provenance</h4><ul class="tiny">${Object.entries(d.provenance).map(([k, v]) => `<li>${esc(k)}: ${esc(v)}</li>`).join("")}</ul>` : ""}
+  </article>`;
+}
+function vVerify() {
+  const v = S.exp.verification;
+  const btn = `<button class="btn primary" data-act="verify">${v ? "↻ Re-run verification" : "Run verification"}</button>`;
+  if (!v) return empty("Not verified yet", "Re-checks every fact, name, date and citation against the ORIGINAL pages and the trusted corpus. Nothing unverified is ever approved.", btn);
+  const kind = v.approved ? "ok" : "bad";
+  const claimRows = v.verified_claims.map(c => `<tr><td>${esc(String(c.claim).slice(0, 150))}</td><td>${/p\.\d+/.test(c.source) ? ref(c.source.replace(/ p\.\d+$/, ""), (c.source.match(/p\.(\d+)$/) || [])[1]) : esc(c.source)}</td><td>${esc(c.match_type)}</td><td>${esc(c.confidence)}</td></tr>`).join("");
+  return `<div class="hero ${kind}"><div><h3>${esc(v.final_result)}</h3><p>${v.verified_claims.length} verified · ${v.unsupported_claims.length} unsupported · ${v.citation_status.length} citations checked</p></div>${btn}</div>
+  ${v.unsupported_claims.length ? `<div class="card" style="margin-bottom:16px;border-color:var(--bad)"><h3>Unsupported claims <span class="badge b-bad">${v.unsupported_claims.length}</span></h3>
+    <ul class="list">${v.unsupported_claims.map(u => `<li>${esc(u.claim)}<span class="snip">${esc(u.origin)} - ${esc(u.reason)}</span></li>`).join("")}</ul></div>` : ""}
+  <div class="grid g2">
+  <div class="card"><h3>Citation status <small>${v.citation_status.length}</small></h3><table><tr><th>Authority</th><th></th></tr>${v.citation_status.map(c =>
+    `<tr><td>${esc(c.citation)}<span class="snip" style="display:block;color:var(--muted);font-size:12px">${esc(c.reason)}</span></td><td><span class="badge ${c.supports_claim ? "b-ok" : "b-bad"}">${c.supports_claim ? "OK" : "FAIL"}</span></td></tr>`).join("")}</table></div>
+  <div class="card"><h3>Missing information <small>${v.missing_information.length}</small></h3>${v.missing_information.length ? `<ul class="list">${v.missing_information.map(m => `<li>${esc(m)}</li>`).join("")}</ul>` : `<p>None.</p>`}</div></div>
+  <div class="card" style="margin-top:16px"><h3>Verified claims <small>${v.verified_claims.length}</small></h3>
+  <details><summary>Show all verified claims with their source page</summary><table style="margin-top:10px"><tr><th>Claim</th><th>Source</th><th>Match</th><th>Conf.</th></tr>${claimRows}</table></details></div>`;
+}
+function renderAnswer(a) {
+  if (!a) return "";
+  const lines = [], rx = /^- (.*?)\s{2}\((.*)\)\s*$/;
+  (a.answer || "").split("\n").forEach(l => { const m = l.match(rx); if (m) lines.push({t: m[1], s: m[2]}); });
+  const refs = Object.fromEntries((a.references || []).map(r => [r.label, r]));
+  const body = a.status === "answered" && lines.length
+    ? `<ul>${lines.map(x => { const r = refs[x.s]; const src = r && r.origin === "document" ? ref(r.document, r.page) : `<span class="badge b-mute">${esc(x.s)}</span>`; return `<li>${esc(x.t)} ${src}</li>`; }).join("")}</ul>`
+    : `<span class="nf">${esc(a.answer)}</span>`;
+  const v = a.verification;
+  const vb = v ? `<span class="badge ${v.approved ? "b-ok" : "b-bad"}">${v.approved ? "✓ " : "✕ "}${esc(v.final_result)}</span>` : "";
+  return body + `<div class="meta">${vb}${a.status === "answered" ? `<span class="badge b-mute">confidence ${esc(a.confidence)}</span>` : ""}</div>`;
+}
+function vChat() {
+  const sugg = ["Who is the accused?", "Who is the complainant?", "What evidence was recovered?", "Which sections are invoked?", "What is the punishment for murder?", "What information is missing?"];
+  const msgs = S.chat.map(m => m.role === "user" ? `<div class="bubble user">${esc(m.text)}</div>`
+    : m.pending ? `<div class="bubble bot"><span class="dots"><span></span><span></span><span></span></span></div>`
+    : `<div class="bubble bot">${m.err ? `<span class="nf">${esc(m.err)}</span>` : renderAnswer(m.ans)}</div>`).join("");
+  return `<div class="chat"><div class="sugg">${sugg.map(s => `<button data-q="${esc(s)}">${esc(s)}</button>`).join("")}</div>
+  <div class="msgs" id="msgs">${msgs || `<div class="empty">Ask about the case documents, the pipeline output, or the IPC/CrPC provisions in the trusted corpus.<br>Anything the sources don't support gets “Not found”.</div>`}</div>
+  <div class="composer"><textarea class="in" id="msgBox" rows="1" placeholder="Ask a question…  (Enter to send, Shift+Enter for a new line)">${esc(S.msg)}</textarea>
+  <button class="btn primary" id="sendBtn">Send</button></div></div>`;
+}
+function vDocs() {
+  if (!S.pages.length) return empty("No documents loaded", "Upload a case document to see the exact pages the agents read.");
+  return S.pages.map(p => `<div class="card page" data-doc="${esc(p.doc)}" data-page="${p.page}"><h3>${esc(p.doc)} <small>page ${p.page}</small></h3><pre>${esc(p.text)}</pre></div>`).join("");
+}
+const VIEWS = {overview: vOverview, review: vReview, research: vResearch, draft: vDraft, verify: vVerify, chat: vChat, docs: vDocs};
+
+function render() {
+  if (!S.snap) return;
+  renderSide(); renderTabs();
+  $("#view").innerHTML = VIEWS[S.tab]();
+  if (S.tab === "chat") { const m = $("#msgs"); if (m) m.lastElementChild && m.lastElementChild.scrollIntoView({block: "end"}); }
+}
+
+/* ---------- chat ---------- */
+async function send(q) {
+  q = (q || "").trim(); if (!q) return;
+  S.msg = ""; S.chat.push({role: "user", text: q}, {role: "bot", pending: true}); render();
+  try { const j = await api("/api/chat", {question: q}); apply(j); S.chat[S.chat.length - 1] = {role: "bot", ans: j.result}; }
+  catch (e) { S.chat[S.chat.length - 1] = {role: "bot", err: "Something went wrong: " + e.message}; }
+  render();
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-tab],[data-act],[data-doc],[data-q],#sendBtn,#copyDraft,#dlDraft");
+  if (!t) return;
+  if (t.dataset.tab) { S.tab = t.dataset.tab; render(); return; }
+  if (t.classList.contains("ref")) { openDoc(t.dataset.doc, t.dataset.page); return; }
+  if (t.dataset.q) { send(t.dataset.q); return; }
+  if (t.id === "sendBtn") { send($("#msgBox").value); return; }
+  if (t.id === "copyDraft") { navigator.clipboard.writeText(paperText(S.exp.draft)).then(() => toast("Draft copied.")); return; }
+  if (t.id === "dlDraft") {
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([paperText(S.exp.draft)], {type: "text/plain"}));
+    a.download = (S.exp.draft.document_title || "draft").replace(/\W+/g, "_") + ".txt"; a.click(); return;
+  }
+  const act = t.dataset.act; if (!act) return;
+  const c = cfg();
+  if (act === "review") { if (!needDocs()) act_("/api/review", {}, "review"); }
+  else if (act === "research") { S.q = ($("#q") || {}).value || S.q; act_("/api/research", {query: S.q}, "research"); }
+  else if (act === "research-case") { if (!needDocs()) act_("/api/research", {}, "research"); }
+  else if (act === "draft") { if (!needDocs()) act_("/api/draft", {...c, type: ($("#draftType") || {}).value || c.type}, "draft"); }
+  else if (act === "verify") { if (!needDocs()) act_("/api/verify", {}, "verify"); }
+});
+const act_ = (p, b, t) => act(p, b, t).catch(() => {});
+document.addEventListener("keydown", e => {
+  if (e.target.id === "msgBox") {
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(e.target.value); }
+  }
+});
+document.addEventListener("input", e => { if (e.target.id === "msgBox") S.msg = e.target.value; if (e.target.id === "q") S.q = e.target.value; });
+document.addEventListener("keydown", e => { if (e.target.id === "q" && e.key === "Enter") { e.preventDefault(); act_("/api/research", {query: e.target.value}, "research"); } });
+
+$("#fullBtn").onclick = () => { if (needDocs()) return; act("/api/full", cfg(), "overview").then(() => toast("Pipeline complete.")).catch(() => {}); };
+$("#sampleBtn").onclick = () => loadDocs({sample: true}).catch(() => {});
+$("#resetBtn").onclick = async () => {
+  if (!confirm("Reset the session? Loaded documents and results will be cleared (uploaded files stay on disk).")) return;
+  const j = await api("/api/reset", {}); apply(j); S.chat = []; S.pages = []; S.uploaded = []; S.tab = "overview"; render(); toast("Session reset.");
+};
+const drop = $("#drop"), fileIn = $("#file");
+drop.onclick = () => fileIn.click();
+fileIn.onchange = () => { uploadFiles([...fileIn.files]); fileIn.value = ""; };
+["dragenter", "dragover"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", e => uploadFiles([...e.dataTransfer.files]));
+$("#themeBtn").onclick = () => {
+  const cur = document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  const nx = cur === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = nx;
+  try { localStorage.setItem("theme", nx); } catch (e) {}
+};
+try { const th = localStorage.getItem("theme"); if (th) document.documentElement.dataset.theme = th; } catch (e) {}
+
+/* ---------- boot ---------- */
+(async () => {
+  try { const j = await api("/api/state"); apply(j); await refreshPages(); render(); }
+  catch (e) { document.body.insertAdjacentHTML("afterbegin", '<div class="banner" style="margin:20px">Cannot reach the server. Run: python server.py</div>'); }
+})();
+</script>
+</body>
+</html>
