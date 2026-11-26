@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import base64
 import json
+import os
 import re
 import sys
 import threading
@@ -33,8 +34,8 @@ from legal_case_review_agent import load_documents                # noqa: E402
 from legal_drafting_agent import LEGAL_GROUNDS_MAP, TITLE_MAP     # noqa: E402
 
 STATIC = BASE / "static"
-UPLOADS = BASE / "uploads"
-UPLOADS.mkdir(exist_ok=True)
+UPLOADS = Path("/tmp/uploads") if os.environ.get("VERCEL") else BASE / "uploads"
+UPLOADS.mkdir(parents=True, exist_ok=True)
 
 MAX_BODY = 30 * 1024 * 1024
 ALLOWED_EXT = {".txt", ".md", ".pdf"}
